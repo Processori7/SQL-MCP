@@ -1,0 +1,17 @@
+{
+  "sql-stdio": {
+    "disabled": false,
+    "timeout": 60,
+    "type": "stdio",
+    "command": "python",
+    "args": [
+      "-X", "utf8",
+      "-m",
+      "src.main"
+    ],
+    "env": {
+      "PYTHONIOENCODING": "utf-8",
+      "PYTHONLEGACYWINDOWSSTDIO": "0"
+    }
+ }
+}

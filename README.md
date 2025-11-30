@@ -16,7 +16,11 @@ MCP (Model Context Protocol) сервер для выполнения запро
 
 ## Установка
 
-1. **Клонируйте или создайте папку проекта**
+1. **Клонируйте репозиторий:**
+    ```bash
+    git clone https://github.com/Processori7/SQL-MCP.git
+    cd SQL-MCP
+    ```
 
 2. **Создайте и активируйте виртуальное окружение (рекомендуется):**
     ```bash
@@ -50,13 +54,15 @@ MCP (Model Context Protocol) сервер для выполнения запро
       "command": "python",
       "args": ["-X", "utf8", "-m", "src.main"],
       "env": {
-        "PYTHONPATH": "E:\\Users\\User\\Desktop\\sql_mcp",
+        "PYTHONPATH": "C:\\path\\to\\SQL-MCP",
         "PYTHONIOENCODING": "utf-8"
       }
     }
   }
 }
 ```
+
+**Примечание:** Замените `C:\\path\\to\\SQL-MCP` на реальный путь к папке проекта.
 
 **Важно для Windows:** Флаг `-X utf8` и переменная `PYTHONIOENCODING` обеспечивают корректную работу с кириллицей.
 
@@ -401,7 +407,11 @@ MCP (Model Context Protocol) server for executing database queries using natural
 
 ## Installation
 
-1. **Clone or create the project folder**
+1. **Clone the repository:**
+    ```bash
+    git clone https://github.com/Processori7/SQL-MCP.git
+    cd SQL-MCP
+    ```
 
 2. **Create and activate a virtual environment (recommended):**
     ```bash
@@ -435,13 +445,15 @@ Add to your MCP client configuration (e.g., `cline_mcp_settings.json`):
       "command": "python",
       "args": ["-X", "utf8", "-m", "src.main"],
       "env": {
-        "PYTHONPATH": "E:\\Users\\User\\Desktop\\sql_mcp",
+        "PYTHONPATH": "C:\\path\\to\\SQL-MCP",
         "PYTHONIOENCODING": "utf-8"
       }
     }
   }
 }
 ```
+
+**Note:** Replace `C:\\path\\to\\SQL-MCP` with the actual path to the project folder.
 
 **Important for Windows:** The `-X utf8` flag and `PYTHONIOENCODING` variable ensure proper handling of non-ASCII characters.
 
